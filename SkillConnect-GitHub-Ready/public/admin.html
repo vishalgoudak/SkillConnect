@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillConnect | Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .admin-wrap{max-width:1000px;margin:40px auto;padding:20px}
+    .admin-form{display:grid;gap:12px;background:white;padding:24px;border-radius:12px}
+    .admin-form input,.admin-form textarea,.admin-form select{padding:12px;border:1px solid #ccd5df;border-radius:6px;font:inherit}
+    .admin-table{width:100%;border-collapse:collapse;margin-top:25px;background:white}
+    .admin-table th,.admin-table td{padding:12px;border-bottom:1px solid #e5eaf0;text-align:left}
+    .admin-message{margin:12px 0}
+  </style>
+</head>
+<body>
+  <header class="header"><nav class="navbar"><a class="logo" href="/">Skill<span>Connect</span></a><div style="display:flex;gap:10px;align-items:center;"><a class="nav-button" href="/">Back to website</a><button type="button" id="adminLogout" class="nav-button" hidden>Logout</button></div></nav></header>
+  <main class="admin-wrap">
+    <h1>Admin dashboard</h1>
+    <p>Sign in with an admin account to add opportunities and review applications.</p>
+    <p id="adminMessage" class="admin-message" role="status"></p>
+    <form id="resourceForm" class="admin-form">
+      <h2 id="resourceFormTitle">Add a resource</h2>
+      <input type="hidden" id="resourceId">
+      <select id="resourceType" required>
+        <option value="skill">Skill</option><option value="training">Training</option>
+        <option value="internship">Internship</option><option value="job">Job</option><option value="scheme">Scheme</option>
+      </select>
+      <input id="resourceTitle" placeholder="Title" required>
+      <textarea id="resourceDescription" placeholder="Description" required rows="4"></textarea>
+      <input id="resourceCategory" placeholder="Category">
+      <input id="resourceLocation" placeholder="Location">
+      <input id="resourceLink" type="url" placeholder="External link (optional)">
+      <div style="display:flex;gap:10px;">
+        <button class="primary-btn" type="submit" id="resourceSubmitBtn">Add resource</button>
+        <button class="secondary-btn" type="button" id="resourceCancelBtn" style="color:#102e50;border-color:#cbd5df;" hidden>Cancel Edit</button>
+      </div>
+    </form>
+    <h2 style="margin-top:30px">Active Resources</h2>
+    <button id="loadResources" class="primary-btn" type="button">Load resources</button>
+    <div id="resourcesList"></div>
+    <h2 style="margin-top:30px">Applications</h2>
+    <button id="loadApplications" class="primary-btn" type="button">Load applications</button>
+    <div id="applications"></div>
+    <h2 style="margin-top:30px">Contact Messages</h2>
+    <button id="loadContacts" class="primary-btn" type="button">Load messages</button>
+    <div id="contactsList"></div>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

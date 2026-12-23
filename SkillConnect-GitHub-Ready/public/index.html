@@ -1,0 +1,957 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover local skill development, vocational training, internships and employment opportunities.">
+
+    <title>SkillConnect | Skills & Employment Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Skill<span>Connect</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#jobs" class="nav-button">
+                Explore Now
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                YOUR FUTURE STARTS HERE
+            </span>
+
+            <h1>
+                Build Your Skills.<br>
+                Build Your Future.
+            </h1>
+
+            <p>
+                Discover local skill development programs,
+                vocational training, internships and employment
+                opportunities to create a better future.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#skills" class="primary-btn">
+                    Explore Skills →
+                </a>
+
+                <a href="#jobs" class="secondary-btn">
+                    Find Opportunities
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-info">
+
+            <div class="info-card">
+                <span>🎯</span>
+                <h3>Learn</h3>
+                <p>Develop new skills</p>
+            </div>
+
+            <div class="info-card">
+                <span>📚</span>
+                <h3>Train</h3>
+                <p>Gain practical knowledge</p>
+            </div>
+
+            <div class="info-card">
+                <span>💼</span>
+                <h3>Grow</h3>
+                <p>Explore career options</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+
+            <span class="section-label">ABOUT OUR PLATFORM</span>
+
+            <h2>Connecting Skills With Opportunities</h2>
+
+            <p>
+                The Local Skill Development and Employment
+                Information Portal is designed to help young
+                people discover learning and career opportunities
+                in their local communities.
+            </p>
+
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <span>🎓</span>
+                <h3>Skill Development</h3>
+                <p>
+                    Discover technical and professional
+                    learning opportunities.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span>🛠️</span>
+                <h3>Practical Training</h3>
+                <p>
+                    Find vocational courses and practical
+                    training programs.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <span>🚀</span>
+                <h3>Career Growth</h3>
+                <p>
+                    Explore internships and employment
+                    information.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILL DEVELOPMENT -->
+    <section class="section skills-section" id="skills">
+
+        <div class="section-heading">
+
+            <span class="section-label">LEARN AND IMPROVE</span>
+
+            <h2>Skill Development Programs</h2>
+
+            <p>
+                Develop the skills needed for modern industries
+                and professional careers.
+            </p>
+
+            <div class="search-container filter-toolbar">
+                <input type="search" id="skillSearch" placeholder="Search skills, training, internships and jobs..." aria-label="Search opportunities">
+                <select id="filterType" aria-label="Filter by opportunity type">
+                    <option value="">All Types</option>
+                    <option value="skill">Skills</option>
+                    <option value="training">Vocational Training</option>
+                    <option value="internship">Internships</option>
+                    <option value="job">Jobs</option>
+                    <option value="scheme">Government Schemes</option>
+                </select>
+                <select id="filterCategory" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                </select>
+                <select id="filterLocation" aria-label="Filter by location">
+                    <option value="all">All Locations</option>
+                </select>
+                <button type="button" id="clearFiltersBtn" class="secondary-btn filter-clear-btn" hidden>Clear</button>
+            </div>
+
+        </div>
+
+        <div id="searchResultsWrap" class="search-results-wrap" hidden>
+            <div class="search-results-header">
+                <h3>Search &amp; Filter Results</h3>
+                <p id="searchResultsCount" role="status"></p>
+            </div>
+            <div class="card-grid" id="search-results-grid"></div>
+        </div>
+
+        <div class="card-grid" id="skills-grid">
+
+            <article class="card">
+                <div class="card-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>
+                    Learn HTML, CSS, JavaScript and
+                    modern website development.
+                </p>
+                <span class="tag">Technical Skills</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🐍</div>
+                <h3>Programming</h3>
+                <p>
+                    Learn C, C++, Java, Python and
+                    problem-solving techniques.
+                </p>
+                <span class="tag">Programming</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">📊</div>
+                <h3>Data Analytics</h3>
+                <p>
+                    Learn data analysis, visualization
+                    and reporting.
+                </p>
+                <span class="tag">Data Skills</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🗣️</div>
+                <h3>Communication Skills</h3>
+                <p>
+                    Improve speaking, teamwork and
+                    presentation abilities.
+                </p>
+                <span class="tag">Soft Skills</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">📱</div>
+                <h3>Digital Marketing</h3>
+                <p>
+                    Learn SEO, social media and
+                    online marketing.
+                </p>
+                <span class="tag">Marketing</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Graphic Design</h3>
+                <p>
+                    Learn visual communication and
+                    digital design fundamentals.
+                </p>
+                <span class="tag">Creative Skills</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRENDING CAREER SKILLS -->
+    <section class="section trending-section" id="trending">
+
+        <div class="section-heading">
+
+            <span class="section-label">FUTURE-READY SKILLS</span>
+
+            <h2>🔥 Trending Career Skills</h2>
+
+            <p>
+                Explore emerging technologies and skills
+                gaining importance across industries.
+            </p>
+
+        </div>
+
+        <div class="card-grid" id="trending-grid">
+
+            <article class="card trending-card">
+                <div class="card-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Explore AI tools and intelligent
+                    applications.
+                </p>
+                <span class="tag">AI Technology</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">🌐</div>
+                <h3>Full Stack Development</h3>
+                <p>
+                    Learn frontend and backend
+                    web development.
+                </p>
+                <span class="tag">Web Technology</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">🧠</div>
+                <h3>Machine Learning</h3>
+                <p>
+                    Understand data-driven models
+                    and predictions.
+                </p>
+                <span class="tag">AI Technology</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">🔐</div>
+                <h3>Cybersecurity</h3>
+                <p>
+                    Learn digital security and
+                    information protection.
+                </p>
+                <span class="tag">Security</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>
+                    Understand cloud platforms
+                    and infrastructure.
+                </p>
+                <span class="tag">Cloud Technology</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">📈</div>
+                <h3>Data Science</h3>
+                <p>
+                    Explore statistics, data analysis
+                    and machine learning.
+                </p>
+                <span class="tag">Data Technology</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>
+                    Create attractive and
+                    user-friendly interfaces.
+                </p>
+                <span class="tag">Design</span>
+            </article>
+
+            <article class="card trending-card">
+                <div class="card-icon">⚙️</div>
+                <h3>Robotics & Automation</h3>
+                <p>
+                    Explore automation and
+                    robotics fundamentals.
+                </p>
+                <span class="tag">Engineering</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOCATIONAL TRAINING -->
+    <section class="section training-section" id="training">
+
+        <div class="section-heading">
+
+            <span class="section-label">PRACTICAL LEARNING</span>
+
+            <h2>Vocational Training Programs</h2>
+
+            <p>
+                Explore hands-on skill categories with learning outcomes, eligibility,
+                and local registration guidance. Starter details should be verified with the training center.
+            </p>
+
+        </div>
+
+        <div class="card-grid training-grid" id="training-grid">
+
+            <article class="card opportunity-card" data-catalog-key="training:computer training">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🖥️</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>Computer Training</h3>
+                <p>Build practical digital literacy, typing, documents, spreadsheets, and safe internet skills for office and administrative roles.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Office Productivity</span>
+                    <span class="skill-chip">Spreadsheets</span>
+                    <span class="skill-chip">Digital Literacy</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Computer</span>
+                    <span class="tag location-tag">Offline / Center-based</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:computer training">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:computer training" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:computer training">Register Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="training:electrical training">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">⚡</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>Electrical Training</h3>
+                <p>Learn domestic and commercial wiring layouts, safety standards, circuit testing, and appliance maintenance.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Safe Wiring</span>
+                    <span class="skill-chip">Multimeter Testing</span>
+                    <span class="skill-chip">Safety Standards</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Technical</span>
+                    <span class="tag location-tag">Hands-on Lab</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:electrical training">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:electrical training" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:electrical training">Register Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="training:solar technology">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">☀️</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>Solar Technology</h3>
+                <p>Understand solar PV panel installation, inverter and battery sizing, rooftop safety, and system troubleshooting.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Solar PV Setup</span>
+                    <span class="skill-chip">Inverter Sizing</span>
+                    <span class="skill-chip">System Maintenance</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Green Energy</span>
+                    <span class="tag location-tag">Offline / Hybrid</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:solar technology">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:solar technology" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:solar technology">Register Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="training:ev maintenance">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🔧</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>EV Maintenance</h3>
+                <p>Explore electric vehicle battery packs, motor diagnostics, charging safety protocols, and preventive servicing.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">High-Voltage Safety</span>
+                    <span class="skill-chip">BMS Diagnostics</span>
+                    <span class="skill-chip">EV Servicing</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Automotive</span>
+                    <span class="tag location-tag">Workshop Practical</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:ev maintenance">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:ev maintenance" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:ev maintenance">Register Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="training:tailoring">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">✂️</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>Tailoring</h3>
+                <p>Practice accurate body measurements, pattern drafting, sewing machine operation, and garment finishing.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Pattern Drafting</span>
+                    <span class="skill-chip">Machine Stitching</span>
+                    <span class="skill-chip">Garment Finishing</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Vocational</span>
+                    <span class="tag location-tag">Offline Practical</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:tailoring">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:tailoring" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:tailoring">Register Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="training:entrepreneurship">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🏢</span>
+                    <span class="status-badge badge-starter">Starter Catalog</span>
+                </div>
+                <h3>Entrepreneurship</h3>
+                <p>Learn small business planning, basic bookkeeping, pricing, customer service, and local enterprise setup.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Business Planning</span>
+                    <span class="skill-chip">Bookkeeping</span>
+                    <span class="skill-chip">Customer Service</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Business</span>
+                    <span class="tag location-tag">Online / Hybrid</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="training:entrepreneurship">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="training:entrepreneurship" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn register-training-btn" data-catalog-key="training:entrepreneurship">Register Now</button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTERNSHIPS -->
+    <section class="section internship-section" id="internships">
+
+        <div class="section-heading">
+
+            <span class="section-label">GAIN EXPERIENCE</span>
+
+            <h2>Internship Opportunities</h2>
+
+            <p>
+                Explore sample internship roles showing required skills, learning objectives,
+                and eligibility. Example listings are clearly marked for demonstration.
+            </p>
+
+        </div>
+
+        <div class="card-grid balanced-two-grid" id="internships-grid">
+
+            <article class="card opportunity-card" data-catalog-key="internship:web development intern">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">💻</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Web Development Intern</h3>
+                <p>Assist with building responsive pages, connecting REST APIs, and fixing frontend layout issues.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">HTML</span>
+                    <span class="skill-chip">CSS</span>
+                    <span class="skill-chip">JavaScript</span>
+                    <span class="skill-chip">REST APIs</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Web Development</span>
+                    <span class="tag location-tag">Eligibility: Students / Learners</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="internship:web development intern">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="internship:web development intern" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="internship:web development intern">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="internship:ai intern">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🤖</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>AI Intern</h3>
+                <p>Practice Python data preparation, introductory machine learning workflows, and model evaluation.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">Data Prep</span>
+                    <span class="skill-chip">ML Basics</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Artificial Intelligence</span>
+                    <span class="tag location-tag">Eligibility: Basic Python</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="internship:ai intern">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="internship:ai intern" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="internship:ai intern">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="internship:data analyst intern">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">📊</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Data Analyst Intern</h3>
+                <p>Learn SQL querying, spreadsheet cleaning, and building clear summary charts for reporting.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">SQL</span>
+                    <span class="skill-chip">Spreadsheets</span>
+                    <span class="skill-chip">Visualization</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Data Analytics</span>
+                    <span class="tag location-tag">Eligibility: Graduates / Students</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="internship:data analyst intern">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="internship:data analyst intern" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="internship:data analyst intern">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="internship:ui/ux design intern">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🎨</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>UI/UX Design Intern</h3>
+                <p>Design wireframes, improve interface accessibility, and collaborate on user-friendly web flows.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Wireframing</span>
+                    <span class="skill-chip">UI Design</span>
+                    <span class="skill-chip">Accessibility</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Design</span>
+                    <span class="tag location-tag">Eligibility: Design Portfolio</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="internship:ui/ux design intern">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="internship:ui/ux design intern" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="internship:ui/ux design intern">Apply Now</button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EMPLOYMENT -->
+    <section class="section jobs-section" id="jobs">
+
+        <div class="section-heading">
+
+            <span class="section-label">CAREER OPPORTUNITIES</span>
+
+            <h2>Employment Opportunities</h2>
+
+            <p>
+                Explore entry-level and technical career paths with responsibilities, skills, and qualifications.
+                Sample roles are clearly labeled as Example Listings.
+            </p>
+
+        </div>
+
+        <div class="card-grid balanced-two-grid" id="jobs-grid">
+
+            <article class="card opportunity-card" data-catalog-key="job:junior web developer">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">👨‍💻</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Junior Web Developer</h3>
+                <p>Build responsive web pages, integrate REST APIs, and maintain accessible frontend components.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">HTML</span>
+                    <span class="skill-chip">CSS</span>
+                    <span class="skill-chip">JavaScript</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Fresher / Entry-Level</span>
+                    <span class="tag location-tag">Check provider</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="job:junior web developer">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="job:junior web developer" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="job:junior web developer">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="job:data analyst">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">📊</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Data Analyst</h3>
+                <p>Analyze structured datasets, write SQL queries, and prepare operational summary reports.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">SQL</span>
+                    <span class="skill-chip">Spreadsheets</span>
+                    <span class="skill-chip">Reporting</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Entry-Level</span>
+                    <span class="tag location-tag">Check provider</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="job:data analyst">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="job:data analyst" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="job:data analyst">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="job:computer operator">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🖥️</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Computer Operator</h3>
+                <p>Manage digital records, document formatting, spreadsheet tracking, and day-to-day office systems.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Typing</span>
+                    <span class="skill-chip">Office Tools</span>
+                    <span class="skill-chip">Data Entry</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Fresher</span>
+                    <span class="tag location-tag">Local / On-site</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="job:computer operator">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="job:computer operator" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="job:computer operator">Apply Now</button>
+                </div>
+            </article>
+
+            <article class="card opportunity-card" data-catalog-key="job:technical assistant">
+                <div class="card-top-row">
+                    <span class="card-icon" aria-hidden="true">🔧</span>
+                    <span class="status-badge badge-example">Example Listing</span>
+                </div>
+                <h3>Technical Assistant</h3>
+                <p>Support computer labs, hardware setup, basic network troubleshooting, and preventive maintenance.</p>
+                <div class="skill-chips">
+                    <span class="skill-chip">Hardware Setup</span>
+                    <span class="skill-chip">Troubleshooting</span>
+                    <span class="skill-chip">Lab Support</span>
+                </div>
+                <div class="card-meta-row">
+                    <span class="tag">Entry-Level</span>
+                    <span class="tag location-tag">Local / On-site</span>
+                </div>
+                <div class="card-actions">
+                    <button type="button" class="btn-outline details-btn" data-catalog-key="job:technical assistant">View Details</button>
+                    <button type="button" class="btn-outline save-btn" data-catalog-key="job:technical assistant" aria-pressed="false">Save</button>
+                    <button type="button" class="card-action-btn apply-btn" data-catalog-key="job:technical assistant">Apply Now</button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- GOVERNMENT SCHEMES -->
+    <section class="section government-section" id="schemes">
+
+        <div class="section-heading">
+
+            <span class="section-label">PUBLIC LEARNING RESOURCES</span>
+
+            <h2>Government Skill Development Schemes</h2>
+
+            <p>
+                Explore official portals that provide
+                information about training and skill programs.
+            </p>
+
+        </div>
+
+        <div class="scheme-grid" id="schemes-grid">
+
+            <article class="scheme-card">
+                <h3>Skill India</h3>
+                <p>
+                    Explore national skill development
+                    initiatives and learning information.
+                </p>
+                <a href="https://www.skillindiadigital.gov.in/"
+                   target="_blank" rel="noopener noreferrer">
+                    Official Website →
+                </a>
+            </article>
+
+            <article class="scheme-card">
+                <h3>National Career Service</h3>
+                <p>
+                    Explore employment services,
+                    career information and job resources.
+                </p>
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank" rel="noopener noreferrer">
+                    Official Website →
+                </a>
+            </article>
+
+            <article class="scheme-card">
+                <h3>PMKVY</h3>
+                <p>
+                    Learn about the Pradhan Mantri
+                    Kaushal Vikas Yojana.
+                </p>
+                <a href="https://www.msde.gov.in/"
+                   target="_blank" rel="noopener noreferrer">
+                    Ministry Website →
+                </a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">OUR PURPOSE</span>
+
+            <h2>Why Choose SkillConnect?</h2>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-box">
+                <span>🎯</span>
+                <h3>Easy Access</h3>
+                <p>
+                    Discover different opportunities
+                    through one platform.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <span>📚</span>
+                <h3>Learning Resources</h3>
+                <p>
+                    Explore technical and vocational
+                    learning information.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <span>💼</span>
+                <h3>Career Awareness</h3>
+                <p>
+                    Understand different career
+                    and employment options.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <span>🌍</span>
+                <h3>Community Support</h3>
+                <p>
+                    Improve access to local
+                    learning information.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <div class="contact-content">
+
+            <span class="section-label">GET IN TOUCH</span>
+
+            <h2>Start Building Your Future Today</h2>
+
+            <p>
+                Explore learning opportunities and
+                discover new career possibilities.
+            </p>
+
+            <div class="contact-details">
+
+                <p><strong>Email:</strong> skillconnect@example.com</p>
+
+                <p><strong>Location:</strong> Your Local Community</p>
+
+            </div>
+
+            <form id="contactForm" class="contact-form-box" novalidate>
+                <h3>Send Us a Message</h3>
+                <div class="contact-form-row">
+                    <input type="text" id="contactName" name="name" placeholder="Your Full Name *" required minlength="2" maxlength="120" aria-label="Full Name">
+                    <input type="email" id="contactEmail" name="email" placeholder="Your Email *" required maxlength="190" aria-label="Email Address">
+                </div>
+                <input type="text" id="contactSubject" name="subject" placeholder="Subject (optional)" maxlength="180" aria-label="Subject">
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message (min 10 characters) *" required minlength="10" maxlength="3000" aria-label="Message"></textarea>
+                <button type="submit" class="primary-btn" id="contactSubmitBtn">Send Message</button>
+                <p id="contactStatus" role="status" class="form-status-msg"></p>
+            </form>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    Skill<span>Connect</span>
+                </a>
+
+                <p>
+                    Empowering youth through skills,
+                    training and opportunities.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#jobs">Jobs</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                © 2026 SkillConnect. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
